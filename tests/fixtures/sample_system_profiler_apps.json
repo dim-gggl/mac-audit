@@ -1,0 +1,25 @@
+{
+  "SPApplicationsDataType": [
+    {
+      "_name": "Safari",
+      "path": "/Applications/Safari.app",
+      "obtained_from": "apple",
+      "signed_by": ["Software Signing", "Apple Code Signing Certification Authority", "Apple Root CA"],
+      "version": "17.2"
+    },
+    {
+      "_name": "Xcode",
+      "path": "/Applications/Xcode.app",
+      "obtained_from": "identified_developer",
+      "signed_by": ["Developer ID Application: Apple Inc.", "Developer ID Certification Authority", "Apple Root CA"],
+      "version": "15.2"
+    },
+    {
+      "_name": "SketchyApp",
+      "path": "/Applications/SketchyApp.app",
+      "obtained_from": "unknown",
+      "signed_by": [],
+      "version": "1.0"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+COMMAND     PID     USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+mDNSRespo   123     _mdnsresponder   11u  IPv4 0x1234abcd      0t0  UDP *:5353 (LISTEN)
+launchd       1     root              7u  IPv4 0x5678efgh      0t0  TCP *:22 (LISTEN)
+rapportd    456     user             12u  IPv4 0x9abcdef0      0t0  TCP *:49152 (LISTEN)
+Safari      789     user             15u  IPv4 0xdeadbeef      0t0  TCP 192.168.1.10:54321->17.253.1.1:443 (ESTABLISHED)
+Slack       890     user             18u  IPv4 0xcafebabe      0t0  TCP 192.168.1.10:54322->35.190.1.1:443 (ESTABLISHED)

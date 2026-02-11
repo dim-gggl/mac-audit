@@ -1,0 +1,4 @@
+Available network connection services in the current set:
+
+* (Connected)      ABCD1234-5678-EFGH-9012-IJKLMNOPQRST IPSec    "Work VPN"
+* (Disconnected)   WXYZ9876-5432-ABCD-1098-FEDCBA987654 IKEv2    "Personal VPN"
